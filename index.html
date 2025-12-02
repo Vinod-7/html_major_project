@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>HTML Mega Project</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #0a0a0a;
+      color: white;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      background: linear-gradient(90deg, #4350d8, #ff758c, #4350d8);
+      padding: 25px;
+      text-align: center;
+      font-size: 40px;
+      font-weight: bold;
+      animation: fade 2s;
+    }
+
+    nav {
+      text-align: center;
+      padding: 12px;
+      background: #111;
+    }
+
+    nav a {
+      margin: 0 15px;
+      color: #6e8cef;
+      font-size: 18px;
+      font-weight: bold;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #e80808;
+      text-shadow: 0 0 10px #ff0189;
+    }
+
+    section {
+      padding: 40px 20px;
+      margin: auto;
+      max-width: 1000px;
+      animation: slide 1s;
+    }
+
+    h2 {
+      text-align: center;
+      font-size: 30px;
+      color: #0d9ad6;
+      text-shadow: 0 0 10px #05f464;
+    }
+
+    .card {
+      background: #1a1a1a;
+      padding: 20px;
+      margin: 20px 0;
+      border-radius: 10px;
+      box-shadow: 0 0 15px #add509;
+      animation: pop 0.7s;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    th,
+    td {
+      border: 1px solid #dfc30e;
+      padding: 10px;
+      text-align: center;
+    }
+
+    th {
+      background: #4d5fff;
+      color: black;
+    }
+
+    img {
+      display: block;
+      margin: auto;
+      border-radius: 10px;
+      box-shadow: 0 0 20px #01ca44;
+    }
+
+    video,
+    audio {
+      display: block;
+      margin: 20px auto;
+      border-radius: 10px;
+      box-shadow: 0 0 20px #01ca44;
+    }
+
+    form {
+      background: #111;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 0 20px #00ffa6;
+    }
+
+    input,
+    select,
+    textarea {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 5px;
+      border: none;
+    }
+
+    button {
+      padding: 12px 20px;
+      background: #ff030384;
+      border: none;
+      border-radius: 8px;
+      color: black;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: rgb(37, 241, 6);
+      transform: scale(1.1);
+    }
+
+    iframe {
+      width: 100%;
+      height: 350px;
+      border-radius: 10px;
+      box-shadow: 0 0 20px #02f55b;
+    }
+
+    footer {
+      background: #111;
+      text-align: center;
+      padding: 20px;
+      font-size: 18px;
+      color: #ff7eb3;
+    }
+
+    /* Animations */
+    @keyframes fade {
+      from {
+        opacity: 0;
+      }
+
+      to {
+        opacity: 1;
+      }
+    }
+
+    @keyframes slide {
+      from {
+        opacity: 0;
+        transform: translateY(40px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes pop {
+      from {
+        transform: scale(0.8);
+      }
+
+      to {
+        transform: scale(1);
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>HTML MEGA PROJECT</header>
+
+  <nav>
+    <a href="#texts">Text</a>
+    <a href="#media">Media</a>
+    <a href="#lists">Lists</a>
+    <a href="#tables">Tables</a>
+    <a href="#form">Forms</a>
+    <a href="#iframe">Iframe</a>
+  </nav>
+
+  <section id="texts">
+    <h2>Text Formatting</h2>
+
+    <div class="card">
+      <p><b>Bold Text</b></p>
+      <p><i>Italic Text</i></p>
+      <p><u>Underlined Text</u></p>
+      <p><mark>Highlighted Text</mark></p>
+      <p><small>Small Text</small></p>
+      <p>H<sub>2</sub>O</p>
+      <p>X<sup>2</sup></p>
+      <p>&copy; &hearts; &star; Special HTML Entities</p>
+    </div>
+  </section>
+
+  <section id="media">
+    <h2>Images, Audio & Video</h2>
+
+    <div class="card">
+      <h3>Image</h3>
+      <img
+        src="https://www.bollywoodhungama.com/wp-content/uploads/2017/04/Bahubali-The-Beginning-all-set-to-re-release.jpg"
+        width="400">
+
+      <h3>Audio</h3>
+      <audio controls>
+        <source src="./bahubali.mp3" type="audio/mpeg">
+      </audio>
+
+      <h3>Video</h3>
+      <video controls width="500">
+        <source src="./bahu.mp4" type="video/mp4">
+      </video>
+    </div>
+  </section>
+
+  <section id="lists">
+    <h2>Lists</h2>
+    <div class="card">
+      <h3>Ordered List</h3>
+      <ol>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>Bootstrap</li>
+      </ol>
+
+      <h3>Unordered List</h3>
+      <ul>
+        <li>Apple</li>
+        <li>Banana</li>
+        <li>Orange</li>
+      </ul>
+
+      <h3>Description List</h3>
+      <dl>
+        <dt>HTML</dt>
+        <dd>Structure of the web</dd>
+      </dl>
+    </div>
+  </section>
+
+  <section id="tables">
+    <h2>Tables</h2>
+    <div class="card">
+      <table>
+        <tr>
+          <th>Name</th>
+          <th>Marks</th>
+          <th>Grade</th>
+        </tr>
+        <tr>
+          <td>Vinod</td>
+          <td>89</td>
+          <td>A</td>
+        </tr>
+        <tr>
+          <td>sai nithin</td>
+          <td>92</td>
+          <td>A+</td>
+        </tr>
+        <tr>
+          <td>prathap</td>
+          <td>92</td>
+          <td>A+</td>
+        </tr>
+        <tr>
+          <td>mahesh</td>
+          <td>92</td>
+          <td>A+</td>
+        </tr>
+      </table>
+    </div>
+  </section>
+
+  <section id="form">
+    <h2>Forms</h2>
+    <div class="card">
+      <form>
+        <input type="text" placeholder="Enter Name">
+        <input type="email" placeholder="Enter Email">
+        <input type="password" placeholder="Password">
+
+        <select>
+          <option>Select Country</option>
+          <option>India</option>
+          <option>USA</option>
+        </select>
+
+        <textarea placeholder="Enter your message"></textarea>
+
+        <button>Submit</button>
+      </form>
+    </div>
+  </section>
+
+  <section id="iframe">
+    <h2>Iframe Example</h2>
+    <div class="card">
+      <iframe src="https://www.wikipedia.org/"></iframe>
+    </div>
+  </section>
+
+  <footer>
+    &copy; Created by Vinod — HTML Project ✔
+  </footer>
+
+</body>
+
+</html>
